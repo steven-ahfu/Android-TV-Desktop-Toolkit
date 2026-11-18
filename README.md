@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository is archived.** Please use my new project, [Android TV Optimizer](https://github.com/LosLonelyDevs/AndroidTV-Optimizer), an improved version of this app.
+
 <p align="center">
   <img src="assets/ATV Tools.png" alt="ATV Desktop Toolkit" width="600">
 </p>
